@@ -11,7 +11,7 @@ dependencies = [
 
 # 共通ヘルパー（slack_helpers）を、どの章のディレクトリからも import できるようにする
 [build-system]
-requires = ["uv_build>=0.9.26,<0.14"]
+requires = ["uv_build>=0.9.26,<0.15"]
 build-backend = "uv_build"
 
 [tool.uv.build-backend]
